@@ -5,7 +5,7 @@ import { cn } from "@/lib/utils";
 export interface CardProps extends React.HTMLAttributes<HTMLDivElement> {}
 
 export function Card({ className, ...props }: CardProps): React.JSX.Element {
-  return <div className={cn("panel p-6 sm:p-7", className)} {...props} />;
+  return <div className={cn("panel min-w-0 p-6 sm:p-7", className)} {...props} />;
 }
 
 export function CardTitle({
@@ -23,4 +23,3 @@ export function CardDescription({
     <p className={cn("text-sm leading-7 text-stone-300", className)} {...props} />
   );
 }
-

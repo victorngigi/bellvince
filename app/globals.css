@@ -80,11 +80,11 @@ h6 {
   }
 
   .panel {
-    @apply rounded-[30px] border border-white/10 bg-white/[0.045] shadow-ambient backdrop-blur-xl;
+    @apply relative isolate rounded-[30px] border border-white/10 bg-white/[0.045] shadow-[0_20px_60px_rgba(0,0,0,0.28)] backdrop-blur-xl;
   }
 
   .panel-muted {
-    @apply rounded-[24px] border border-white/10 bg-white/[0.03] backdrop-blur-md;
+    @apply relative isolate rounded-[24px] border border-white/10 bg-white/[0.03] backdrop-blur-md;
   }
 
   .eyebrow {
@@ -95,4 +95,3 @@ h6 {
     @apply bg-gradient-to-r from-white via-stone-100 to-amber-100 bg-clip-text text-transparent;
   }
 }
-
