@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bellvinceGradient" x1="0%" x2="100%" y1="0%" y2="100%">
+      <stop offset="0%" stop-color="#FBBF24" />
+      <stop offset="100%" stop-color="#EA580C" />
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="32" fill="#09090B" />
+  <rect x="26" y="28" width="16" height="72" rx="8" fill="url(#bellvinceGradient)" transform="rotate(14 34 64)" />
+  <rect x="56" y="28" width="16" height="72" rx="8" fill="#F59E0B" transform="rotate(14 64 64)" opacity="0.95" />
+  <rect x="86" y="28" width="16" height="72" rx="8" fill="#B45309" transform="rotate(14 94 64)" />
+</svg>

@@ -1,0 +1,98 @@
+@import "@fontsource/manrope/400.css";
+@import "@fontsource/manrope/500.css";
+@import "@fontsource/manrope/600.css";
+@import "@fontsource/manrope/700.css";
+@import "@fontsource/space-grotesk/500.css";
+@import "@fontsource/space-grotesk/700.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 9 9 11;
+  --foreground: 250 250 249;
+  --muted: 214 211 209;
+  --subtle: 168 162 158;
+  --surface: 23 23 24;
+  --surface-elevated: 34 32 30;
+  --border: 255 255 255;
+  --accent: 245 158 11;
+  --accent-strong: 234 88 12;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  color: rgb(var(--foreground));
+  background-color: rgb(var(--background));
+  background-image:
+    radial-gradient(circle at 12% 14%, rgba(245, 158, 11, 0.17), transparent 24%),
+    radial-gradient(circle at 88% 16%, rgba(180, 83, 9, 0.16), transparent 26%),
+    linear-gradient(180deg, rgba(255, 255, 255, 0.02), transparent 20%),
+    linear-gradient(135deg, rgba(255, 255, 255, 0.015) 25%, transparent 25%, transparent 50%, rgba(255, 255, 255, 0.015) 50%, rgba(255, 255, 255, 0.015) 75%, transparent 75%, transparent);
+  background-size: auto, auto, auto, 160px 160px;
+  font-family: "Manrope", "Avenir Next", "Segoe UI", sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Space Grotesk", "Avenir Next", "Segoe UI", sans-serif;
+}
+
+::selection {
+  color: rgb(17 24 39);
+  background: rgba(251, 191, 36, 0.85);
+}
+
+@layer base {
+  * {
+    @apply border-white/10;
+  }
+
+  a,
+  button,
+  input,
+  select,
+  textarea {
+    @apply outline-none;
+  }
+
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    @apply ring-2 ring-amber-400 ring-offset-2 ring-offset-slate-950;
+  }
+}
+
+@layer components {
+  .page-shell {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .panel {
+    @apply rounded-[30px] border border-white/10 bg-white/[0.045] shadow-ambient backdrop-blur-xl;
+  }
+
+  .panel-muted {
+    @apply rounded-[24px] border border-white/10 bg-white/[0.03] backdrop-blur-md;
+  }
+
+  .eyebrow {
+    @apply text-[0.7rem] font-semibold uppercase tracking-[0.34em] text-amber-300/80;
+  }
+
+  .text-gradient {
+    @apply bg-gradient-to-r from-white via-stone-100 to-amber-100 bg-clip-text text-transparent;
+  }
+}
+
